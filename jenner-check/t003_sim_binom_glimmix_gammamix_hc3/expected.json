@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T03:59:00Z",
+  "_captured_run_id": "r_ea7f7be474b949a9803acd779bb34241",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote baseline_1_1 (40 rows, 2 columns).",
+    "NOTE: PROC GLIMMIX data=event1_1_1",
+    "NOTE: ODS OUTPUT: Estimates written to 'est_group_1_1'.",
+    "NOTE: Table summary1_1 created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

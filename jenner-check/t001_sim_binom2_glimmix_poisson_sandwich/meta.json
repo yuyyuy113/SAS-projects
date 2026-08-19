@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sim_binom2_glimmix_poisson_sandwich",
+  "source_file": "simulation SAS code example.txt",
+  "source_blob_sha": "f80651998d90da33164fce3056d9f824a57b4ad7",
+  "source_commit": "807d64ff82ef7549e487629c022dddfad16cb127",
+  "notes": "sim_binom2 macro (recurrent-event non-inferiority simulation) called with type=rdiff0pois, se=sandwich: generates a two-group Poisson-count baseline, splits each subject's simulated event count via two independent Poisson draws (rate-difference decomposition), then fits PROC GLIMMIX with EMPIRICAL sandwich SEs and an ESTIMATE contrast. N/K reduced from the authors' N=3000,K=1000 to N=40,K=2 so the bundle runs quickly under the unlicensed 100-row cap; rr_trt/lambda_baseline/op/mar_ni left at the authors' own values."
+}
