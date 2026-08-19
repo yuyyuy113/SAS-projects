@@ -1,0 +1,82 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA baseline_1_4
+
+
+NOTE: Wrote baseline_1_4 (40 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA event1_1_4
+
+
+NOTE: Read 40 rows from baseline_1_4.
+NOTE: Wrote event1_1_4 (40 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=event1_1_4
+
+NOTE: Read 40 rows from event1_1_4.
+NOTE: Wrote event1_1_4 (40 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: ODS OUTPUT: ESTIMATES -> est_group_1_4
+NOTE: PROC GLIMMIX data=event1_1_4
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_negbin.spec.json
+NOTE: ODS plot written: glimmix_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glimmix_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glimmix_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glimmix_qq_plot.spec.json
+NOTE: ODS OUTPUT: Estimates written to 'est_group_1_4'.
+NOTE: DATA summary_4
+
+
+NOTE: Read 1 rows from est_group_1_4.
+NOTE: Wrote summary_4 (1 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA baseline_2_4
+
+
+NOTE: Wrote baseline_2_4 (40 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA event1_2_4
+
+
+NOTE: Read 40 rows from baseline_2_4.
+NOTE: Wrote event1_2_4 (40 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=event1_2_4
+
+NOTE: Read 40 rows from event1_2_4.
+NOTE: Wrote event1_2_4 (40 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: ODS OUTPUT: ESTIMATES -> est_group_2_4
+NOTE: PROC GLIMMIX data=event1_2_4
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_negbin.spec.json
+NOTE: ODS plot written: glimmix_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glimmix_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glimmix_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glimmix_qq_plot.spec.json
+NOTE: ODS OUTPUT: Estimates written to 'est_group_2_4'.
+NOTE: DATA summary_4
+
+
+NOTE: Read 1 rows from est_group_2_4.
+NOTE: Read 1 rows from summary_4.
+NOTE: Wrote summary_4 (2 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table summary1_4 created.
+NOTE: PROC SQL statement used.

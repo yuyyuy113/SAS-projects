@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sim_binom_glimmix_negbin_sandwich",
+  "source_file": "simulation SAS code example.txt",
+  "source_blob_sha": "f80651998d90da33164fce3056d9f824a57b4ad7",
+  "source_commit": "807d64ff82ef7549e487629c022dddfad16cb127",
+  "notes": "sim_binom macro called with type=rdiff0, se=sandwich: simulates a baseline Poisson exacerbation count per subject, derives a negative-binomial (gamma-Poisson mixture) recurrent-event count via a rate-difference decomposition, then fits PROC GLIMMIX with EMPIRICAL sandwich SEs, LSMEANS, and an ESTIMATE contrast between arms. N/K reduced from the authors' N=3000,K=1000 to N=40,K=2 to keep the bundle fast under the unlicensed 100-row cap; rr_trt/lambda_baseline/op/mar_ni left at the authors' own values."
+}
